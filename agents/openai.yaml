@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flashcard Quality Export"
+  short_description: "Cria decks Anki com revisão de qualidade"
+  default_prompt: "Use $flashcard-quality-export para transformar meu conteúdo em um deck Anki validado."
